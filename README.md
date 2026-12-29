@@ -1287,3 +1287,4 @@ This is a catch-all category for things that don't fit anywhere else.
 [456]: https://github.com/ArtyProf/steamworks-ffi-node
 [457]: https://github.com/erincatto/box3d
 [458]: https://excaliburjs.com/
+| Free CC0 rigged VRM/MMD 3D avatars & browser GLB/STL converter ([link](https://founden-bot.github.io/free-vrm-mmd-avatars/)) | | |
